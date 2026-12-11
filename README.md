@@ -1,121 +1,75 @@
+<div align="center">
+
 # 👋 Hi, I'm Yuesong (Anakin) Huang
 
-🎓 M.S. in Computer Science @ University of Rochester  
-🧬 Working at the intersection of AI, single-cell genomics, and systems  
-🌎 Based in Rochester, NY  
-📧 yhu116@u.rochester.edu | yhu116@ur.rochester.edu  
-📞 (603) 866-4355  
-🔗 [GitHub](https://github.com/AnakinHuang)
+**Researcher · Developer · Terraria player**
+
+*Curious about how things work. Happiest when I can make them work a little better.*
+
+University of Rochester · Computer Science
+
+[🎮 My mods](#qol-collection) / [🧬 Research](#research) / [💻 Projects](#projects) / [📧 Say hello](mailto:yhu116@u.rochester.edu)
+
+</div>
 
 ---
 
-## 🚀 About Me
+## 💡 A little about me
 
-I’m a computer scientist and researcher interested in how modern ML and foundation models can be used to understand complex systems — from disease-associated brain cell states to end-to-end AI music generation. I enjoy building things that actually run: reproducible pipelines, research code that other people can use, and small systems that behave like “real” tools rather than class demos.
+I enjoy exploring complex systems and building things people can actually use — from models that help us understand brain cell states to tools that make a favorite game feel a little more like home.
 
-Right now, my work spans single-cell foundation models (scGPT, Geneformer), distributed systems, and multimodal generative AI.
+I care about thoughtful design, reproducibility and the little details that make software pleasant to use. I like learning by making things, and making things by learning.
 
----
+<a id="qol-collection"></a>
 
-## 🧪 Current Research
+## 🧩 Anakin's QoL Collection / Anakin的自制模组合集
 
-**Research Assistant, University of Rochester Medical Center**  
-*Training Generative AI to Identify Disease-Associated Cell States* (May 2025 – Present)  
+<div align="center">
 
-- Build end-to-end pipelines for brain snRNA-seq datasets from psychiatric and neurodegenerative cohorts (QC, normalization, HVG selection, batch correction, metadata harmonization).  
-- Apply scGPT-based reference mapping and cell-type annotation; generate latent embeddings with Scanpy / PyTorch on NAIRR GPU clusters (Slurm).  
-- Fine-tune single-cell foundation models (scGPT, Geneformer) for cell-type/state classification and disease trajectories; run ablations and baselines and visualize results with UMAPs and model cards.
+<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3850056975"><img src="https://raw.githubusercontent.com/AnakinHuang/MovementSpeedLimiter/v4.2.0/docs/assets/collection/background/background.png" width="620" alt="Anakin's QoL Collection artwork / Anakin的自制模组合集"></a>
 
----
+**Your game. Your control. / 你的游戏，由你掌控。**
 
-## 🛠️ Technical Skills
+*Five independent quality-of-life mods. One consistent experience.*  
+*五个独立的体验优化模组，一套统一的游玩体验。*
 
-- **Languages:** Python, Java, C, C++, OCaml, Rust, Swift, HTML5, CSS, JavaScript  
-- **Data / Stats / Scripting:** R, Stan, MATLAB, MySQL, PHP, Ruby, C#  
-- **ML / AI:** scikit-learn, PyTorch, TensorFlow, Hugging Face Transformers, GitHub Copilot  
-- **Cloud & Tools:** Git, SSH, Docker, Google Cloud Platform, Google Colab, AWS, Xcode, Visual Studio, VS Code, JetBrains IDEs, RStudio, JMeter, AMP  
-- **Focus Areas:** Machine learning, deep learning, NLP, single-cell modeling, data mining, distributed systems
+[🎮 Steam Workshop Collection / 创意工坊合集](https://steamcommunity.com/sharedfiles/filedetails/?id=3850056975)
 
----
+</div>
 
-## 💻 Highlighted Projects
+What started as a small fix for my own Terraria playthrough grew into a collection of five open-source mods. Each works independently, with optional integrations, native-style interfaces and English / Simplified Chinese support. The goal is simple: more control, less interruption.
 
-### [Milo Music: AI-Powered Music Creation Platform](https://github.com/futurespyhi/MiloMusic)
-An end-to-end multimodal music-generation system.
+- <img src="https://raw.githubusercontent.com/AnakinHuang/MovementSpeedLimiter/v4.2.0/docs/assets/movement_speed_limiter/icon_small.png" width="30" height="30" alt="Movement Speed Limiter icon"> **[Movement Speed Limiter](https://github.com/AnakinHuang/MovementSpeedLimiter)** · 移动速度限制器 — Make movement feel right again, without giving up the equipment you earned. [🎮 Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3849511589)
+- <img src="https://raw.githubusercontent.com/AnakinHuang/MovementSpeedLimiter/v4.2.0/docs/assets/live_mod_config/icon_small.png" width="30" height="30" alt="Live Mod Config icon"> **[Live Mod Config](https://github.com/AnakinHuang/LiveModConfig)** · 模组实时配置器 — Fine-tune supported mod settings while the world keeps running. [🎮 Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3850561384)
+- <img src="https://raw.githubusercontent.com/AnakinHuang/MovementSpeedLimiter/v4.2.0/docs/assets/opacity_transparency_controller/icon_small.png" width="30" height="30" alt="Opacity &amp; Transparency Controller icon"> **[Opacity & Transparency Controller](https://github.com/AnakinHuang/OpacityTransparencyController)** · 透明度控制器 — Keep what matters visible and turn down the visual clutter. [🎮 Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3850014669)
+- <img src="https://raw.githubusercontent.com/AnakinHuang/MovementSpeedLimiter/v4.2.0/docs/assets/equipment_vanity_switch/icon_small.png" width="30" height="30" alt="Equipment &amp; Vanity Switch icon"> **[Equipment & Vanity Switch](https://github.com/AnakinHuang/EquipmentVanitySwitch)** · 装备与时装切换器 — More freedom over equipment appearance, with optional gameplay controls. [🎮 Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3854015368)
+- <img src="https://raw.githubusercontent.com/AnakinHuang/MovementSpeedLimiter/v4.2.0/docs/assets/summon_buff_manager/icon_small.png" width="30" height="30" alt="Summon &amp; Buff Manager icon"> **[Summon & Buff Manager](https://github.com/AnakinHuang/SummonBuffManager)** · 召唤与Buff管理器 — Keep summons, Buffs and the crowded HUD under control. [🎮 Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3854022157)
 
-- Uses Whisper for speech-to-text, Llama-4-Scout for lyric creation, Gemini Flash 2.0 for lyric structuring, and YuE for full music synthesis (vocals + instrumentation).  
-- Provides a Gradio-based UI and a multi-model pipeline supporting quantized deployment across different GPUs.  
-- Implements API orchestration and custom model adapters, benchmarking generation latency (~13–9 minutes depending on GPU).
+<a id="research"></a>
 
-### [DAYS DVCS: Distributed Version Control System in Rust](https://github.com/AnakinHuang/days_distributed_version_control_system)
-A teaching-oriented but fully functional DVCS.
+## 🧬 Research & interests
 
-- Implements Git-like operations such as commits, branching, merging, and remote syncing.  
-- Designed around information hiding and minimal interfaces for the core `FileLog` module.  
-- Written in Rust, with a focus on correctness and clear separation of responsibilities.
+My research at the University of Rochester Medical Center has focused on single-cell foundation models and disease-associated brain cell states. I've worked with brain snRNA-seq data, scGPT and Geneformer, reference mapping, annotation and model fine-tuning, using GPU clusters for reproducible experiments.
 
-### [Body Signals Analysis of Smoking and Drinking](https://github.com/AnakinHuang/body-signals-analysis-of-smoking-and-drinking)
-Using ML to study lifestyle-related physiological patterns.
+I'm also interested in distributed systems, machine learning and creative AI — especially the point where research becomes a tool someone can use.
 
-- Preprocessed and analyzed 70,000+ physiological samples to study associations between body signals and smoking/drinking habits.  
-- Applied PCA for dimensionality reduction and trained SVM and XGBoost models to predict smoking/drinking status, achieving ~81% accuracy with supporting visualizations.
+<a id="projects"></a>
 
-### [Kaggle Tweet Classifier](https://github.com/AnakinHuang/kaggle-project-classification-of-tweets-from-northern-europe)
-NLP for political tweet classification.
+## 💻 Other things I've built
 
-- Classified political tweets from seven Northern European countries.  
-- Built an NLP pipeline with feature extraction and LinearSVC, achieving 77% accuracy.  
+- **[Milo Music](https://github.com/futurespyhi/MiloMusic)** — A collaborative multimodal AI music creation platform, from spoken ideas to lyrics and music.
+- **[DAYS DVCS](https://github.com/AnakinHuang/days_distributed_version_control_system)** — A Git-inspired distributed version control system written in Rust, with commits, branching, merging and remote synchronization.
+- **[Body Signals Analysis](https://github.com/AnakinHuang/body-signals-analysis-of-smoking-and-drinking)** — Exploring physiological patterns associated with smoking and drinking through statistics and machine learning.
+- **[Kaggle Tweet Classifier](https://github.com/AnakinHuang/kaggle-project-classification-of-tweets-from-northern-europe)** — A small NLP project classifying political tweets from Northern Europe.
 
 ---
 
-## 📚 Education
+<div align="center">
 
-**University of Rochester – M.S. in Computer Science**  
-Rochester, NY • Aug 2024 – Present  
+**Thanks for stopping by! 🍻**
 
-- GPA: 3.95/4.00  
-- Graduate Tuition Scholarship (50% of full-time tuition cost)  
-- A’s in all core CS courses (NLP, Machine Vision, Parallel & Distributed Systems, Databases, Networks, etc.)
+*Always happy to talk about research, games, or something interesting to build.*
 
-**University of Rochester – B.S. in Computer Science**  
-Rochester, NY • Aug 2021 – Dec 2023  
+[📧 Email](mailto:yhu116@u.rochester.edu) / [🧩 Explore AQoL](https://steamcommunity.com/sharedfiles/filedetails/?id=3850056975)
 
-- GPA: 3.96/4.00  
-- Merit-based Tuition Scholarship ($5,000)  
-- Dean’s List every semester; A’s in all CS and Math major courses  
-
----
-
-## 💼 Experience
-
-**Research Participant, Department of Mathematics**  
-*University of Rochester* (Jul 2023 – Aug 2023)  
-
-- Studied fractal-based metrics for forecasting retail time-series data.  
-- Computed a Discrete-S Energy metric to approximate Hausdorff dimension and compared it with forecastability scores and compression-based complexity measures.  
-- Evaluated Holt-Winters, Prophet, and LSTM models and analyzed correlations between discrete energy, complexity metrics, and RMSE/SD.
-
-**Teaching Assistant**  
-*University of Rochester* (Sep 2022 – Dec 2023)  
-
-- Supported courses including Computer Organization and Mobile App Development.  
-- Held office hours, answered questions on course material, and graded assignments and exams.
-
-**Computer Science Intern & Web Group Leader**  
-*VISION X LLC, San Jose, CA* (Aug 2020 – Oct 2020)  
-
-- Led a small team to integrate Cohere LLMs into client websites using Django and AWS, creating embedded AI chatbots and premium subscription features.  
-- Optimized backend infrastructure for scalability and responsiveness, improving customer interaction quality by ~30%.  
-- Received a recommendation from the CEO for leadership and problem-solving.
-
----
-
-## 📈 What I’m Up To
-
-- Fine-tuning single-cell foundation models (scGPT, Geneformer) on brain snRNA-seq datasets.  
-- Experimenting with training tricks such as Smart-Freeze, mixture-of-experts, and CUDA 12.x migration on NAIRR/ACES GPUs.  
-- Exploring AI + creative tools, especially systems that combine language, music, and generative models.
-
----
-
-If you’d like to collaborate, feel free to open an issue, start a discussion, or reach out by email.
+</div>
