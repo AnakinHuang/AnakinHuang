@@ -4,7 +4,7 @@
 
 **Computer Scientist · Researcher · Software Developer**
 
-*Curious about how things work. Happiest when I can make them work a little better.*
+*I study how gene expression varies across brain cells.*
 
 M.S. & B.S. in Computer Science · University of Rochester
 
@@ -16,9 +16,9 @@ M.S. & B.S. in Computer Science · University of Rochester
 
 ## 💡 A little about me
 
-I’m a computer scientist and researcher interested in how machine learning and foundation models can help us understand complex systems — from disease‐associated brain cell states to creative AI.
+I studied computer science at the University of Rochester. These days I work with single-cell data at the University of Rochester Medical Center. I’m interested in what changes in brain cell populations can tell us about disease.
 
-I enjoy building things that actually run: reproducible research pipelines, useful software and small systems with thoughtful interfaces. My interests span single‐cell genomics, machine learning, distributed systems and multimodal generative AI.
+Outside that work, I’m interested in distributed systems and generative AI. I’ve worked on a version control system in Rust and helped build a tool that turns a spoken idea into a song.
 
 <a id="research"></a>
 
@@ -28,13 +28,13 @@ I enjoy building things that actually run: reproducible research pipelines, usef
 *Training Generative AI to Identify Disease-Associated Cell States*  
 May 2025 – Present
 
-My research focuses on adapting single‐cell foundation models to brain transcriptomic data and understanding cell states associated with psychiatric and neurodegenerative disease.
+I adapt single-cell foundation models to brain single-nucleus RNA sequencing (snRNA-seq) data to study cell states associated with psychiatric and neurodegenerative diseases.
 
-- **Data and reproducible pipelines:** Build end‐to‐end workflows for brain snRNA-seq, including QC, normalization, highly variable gene selection, batch correction and metadata harmonization.
-- **Reference mapping and annotation:** Apply scGPT‐based reference mapping and cell‐type annotation; generate and analyze latent embeddings using Scanpy and PyTorch on NAIRR GPU clusters with Slurm.
-- **Foundation model adaptation:** Fine‐tune scGPT and Geneformer for cell‐type and state classification; investigate disease trajectories through controlled ablations, baselines, UMAP visualizations and model cards.
+- **Data preparation** · I check data quality, normalize expression values, select highly variable genes, correct for batch effects and reconcile metadata across datasets.
+- **Cell annotation** · I use scGPT to map cells to a reference dataset and assign cell types. I work with Scanpy and PyTorch and run GPU jobs on NAIRR clusters using Slurm.
+- **Model training** · I fine-tune scGPT and Geneformer to classify cell types and states. I compare results against baselines, run ablation studies, inspect embeddings with UMAP and document the experiments in model cards.
 
-I’m particularly interested in efficient model adaptation, including selective freezing, layer‐wise learning rates and mixture‐of‐experts approaches, as well as reproducible GPU training workflows.
+When I switch to a new dataset, how much of the model do I actually need to retrain? That’s one reason I’m interested in freezing selected layers, varying learning rates by layer and experimenting with mixture-of-experts models. I also work on making GPU training runs reproducible.
 
 <a id="education"></a>
 
@@ -52,7 +52,7 @@ Rochester, NY · Aug 2021 – Dec 2023
 
 - GPA: 3.96/4.00
 - Merit‐based Tuition Scholarship ($5,000)
-- Dean’s List every semester; A’s in all CS and mathematics major courses.
+- Dean’s List every semester, with A’s in all CS and mathematics courses for my major.
 
 <a id="projects"></a>
 
@@ -60,54 +60,54 @@ Rochester, NY · Aug 2021 – Dec 2023
 
 ### [Milo Music · AI‐powered music creation](https://github.com/futurespyhi/MiloMusic)
 
-A collaborative, end‐to‐end multimodal music‐generation platform, from spoken ideas to lyrics and music.
+In Milo Music, you describe a song out loud and hear the result. I worked on it as part of a team.
 
-- Integrates Whisper, Llama-4-Scout, Gemini Flash 2.0 and YuE for speech recognition, lyric creation and full music synthesis.
-- Provides a Gradio interface, model adapters and quantized deployment across different GPUs.
-- Benchmarks generation latency and coordinates the multi‐model pipeline.
+- The pipeline uses Whisper, Llama-4-Scout, Gemini 2.0 Flash and YuE for transcription, lyrics and music.
+- We built the interface in Gradio and used model adapters and quantization to run the models on different GPUs.
+- We also measured how long generation took across the pipeline.
 
 ### [DAYS DVCS · Distributed version control in Rust](https://github.com/AnakinHuang/days_distributed_version_control_system)
 
-A Git‐inspired version control system built to explore the design of reliable distributed software.
+DAYS is a Git-inspired version control system written in Rust.
 
-- Implements commits, branching, merging and remote synchronization.
-- Uses information hiding and minimal interfaces around the core `FileLog` module.
+- It supports commits, branches, merges and syncing with a remote.
+- The rest of the system accesses file history through a small interface in `FileLog`.
 
-### [Body Signals Analysis of Smoking and Drinking](https://github.com/AnakinHuang/body-signals-analysis-of-smoking-and-drinking)
+### [Body Signals Analysis of Smoking and Drinking](https://github.com/AnakinHuang/the_impact_on_body-signals-analysis-of-smoking-and-drinking)
 
-A statistical and machine learning study of lifestyle‐related physiological patterns.
+I looked at how physiological measurements relate to smoking and drinking.
 
-- Analyzes 70,000+ physiological samples using dimensionality reduction and predictive models.
-- Uses PCA, SVM and XGBoost, achieving approximately 81% classification accuracy in the project experiments.
+- I analyzed over 70,000 samples and used PCA to reduce the number of features.
+- I used SVM and XGBoost models. Classification accuracy was about 81% in these experiments.
 
 ### [Kaggle Tweet Classifier](https://github.com/AnakinHuang/kaggle-project-classification-of-tweets-from-northern-europe)
 
-An NLP project classifying political tweets from seven Northern European countries, with a feature‐extraction pipeline and LinearSVC achieving 77% accuracy.
+I used LinearSVC to classify political tweets from seven Northern European countries. The classifier reached 77% accuracy in the project.
 
 ## 💼 Earlier experience
 
 **Research Participant · Department of Mathematics, University of Rochester**  
 Jul 2023 – Aug 2023
 
-Studied fractal-based metrics for retail time-series forecasting. Computed Discrete-S Energy as an approximation of Hausdorff dimension and compared it with forecastability, compression-based complexity, and forecast errors from Holt-Winters, Prophet and LSTM.
+I studied whether fractal measures could help predict how hard retail time series are to forecast. I used Discrete-S Energy to approximate Hausdorff dimension, then compared it with forecastability, compression-based complexity and forecast errors from Holt-Winters, Prophet and LSTM models.
 
 **Teaching Assistant · University of Rochester**  
 Sep 2022 – Dec 2023
 
-Supported Computer Organization and Mobile App Development through office hours, assignment and exam grading, and individual student guidance.
+I held office hours, worked with students one-on-one and graded assignments and exams for Computer Organization and Mobile App Development.
 
 **Computer Science Intern & Web Group Leader · VISION X LLC**  
 San Jose, CA · Aug 2020 – Oct 2020
 
-Led a small web development team, worked on chatbot and subscription features, and optimized backend infrastructure using Django and AWS. Received a CEO recommendation for leadership and problem-solving.
+I led a small web team, worked on chatbot and subscription features, and improved the backend using Django and AWS. I received a recommendation from the CEO for leadership and problem-solving.
 
 <details>
 <summary>🛠️ Technical background</summary>
 
-- **Programming:** Python, Java, C, C++, C#, Rust, OCaml, Swift, JavaScript, HTML and CSS.
-- **Data and statistics:** R, Stan, MATLAB, MySQL, PHP and Ruby.
-- **Machine learning:** PyTorch, TensorFlow, scikit-learn, Hugging Face Transformers and Scanpy.
-- **Systems and tooling:** Linux, Git, SSH, Docker, Slurm, cloud platforms (AWS, GCP), Google Colab, JMeter, AMP and common development environments.
+- **Programming and web development** · Python, Java, C, C++, C#, Rust, OCaml, Swift, JavaScript, PHP, Ruby, HTML and CSS.
+- **Data and statistics** · R, Stan, MATLAB and MySQL.
+- **Machine learning** · PyTorch, TensorFlow, scikit-learn, Hugging Face Transformers and Scanpy.
+- **Systems and tools** · Linux, Git, SSH, Docker, Slurm, AWS, GCP, Google Colab, JMeter and AMP.
 
 </details>
 
@@ -123,25 +123,25 @@ Led a small web development team, worked on chatbot and subscription features, a
 
 **Your game. Your control. · 你的游戏，由你掌控。**
 
-*Five independent quality-of-life mods. One consistent experience.*  
-*五个独立的体验优化模组，一套统一的游玩体验。*
+*Five standalone Terraria mods. Pick the ones you want.*<br>
+*五个模组都能单独用，挑喜欢的装就好。*
 
 [🎮 Steam Workshop Collection · 创意工坊合集](https://steamcommunity.com/sharedfiles/filedetails/?id=3850056975)
 
 </div>
 
-Terraria modding is a personal hobby. What started as a small fix for my own playthrough grew into a collection of five open‐source mods. Each works independently, with optional integrations, native-style interfaces and English · Simplified Chinese support. The goal is simple: more control, less interruption.
+I got into Terraria modding during a Calamity playthrough. By late game, I was moving so fast that a small dodge could send me halfway across the arena. I liked my gear. I just wanted to slow down a little. That’s how Movement Speed Limiter started. I’ve made four more mods since then. All five are open source and available in English and Simplified Chinese.
 
 - <img src="https://raw.githubusercontent.com/AnakinHuang/MovementSpeedLimiter/v4.2.0/docs/assets/movement_speed_limiter/icon_small.png" width="30" height="30" alt="Movement Speed Limiter icon"> **[Movement Speed Limiter](https://github.com/AnakinHuang/MovementSpeedLimiter)** · 移动速度限制器 - [🎮 Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3849511589)
-  - Make movement feel right again, without giving up the equipment you earned.
+  - Adjust how fast you run, jump and fly while keeping your gear.
 - <img src="https://raw.githubusercontent.com/AnakinHuang/MovementSpeedLimiter/v4.2.0/docs/assets/live_mod_config/icon_small.png" width="30" height="30" alt="Live Mod Config icon"> **[Live Mod Config](https://github.com/AnakinHuang/LiveModConfig)** · 模组实时配置器 - [🎮 Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3850561384)
-  - Fine‐tune supported mod settings while the world keeps running.
+  - Find and change mod settings while you play.
 - <img src="https://raw.githubusercontent.com/AnakinHuang/MovementSpeedLimiter/v4.2.0/docs/assets/opacity_transparency_controller/icon_small.png" width="30" height="30" alt="Opacity &amp; Transparency Controller icon"> **[Opacity & Transparency Controller](https://github.com/AnakinHuang/OpacityTransparencyController)** · 透明度控制器 - [🎮 Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3850014669)
-  - Keep what matters visible and turn down the visual clutter.
+  - Fade your minions and projectiles so you can see the boss.
 - <img src="https://raw.githubusercontent.com/AnakinHuang/MovementSpeedLimiter/v4.2.0/docs/assets/equipment_vanity_switch/icon_small.png" width="30" height="30" alt="Equipment &amp; Vanity Switch icon"> **[Equipment & Vanity Switch](https://github.com/AnakinHuang/EquipmentVanitySwitch)** · 装备与时装切换器 - [🎮 Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3854015368)
-  - More freedom over equipment appearance, with optional gameplay controls.
+  - Hide individual pieces of armor or let vanity items grant bonuses.
 - <img src="https://raw.githubusercontent.com/AnakinHuang/MovementSpeedLimiter/v4.2.0/docs/assets/summon_buff_manager/icon_small.png" width="30" height="30" alt="Summon &amp; Buff Manager icon"> **[Summon & Buff Manager](https://github.com/AnakinHuang/SummonBuffManager)** · 召唤与Buff管理器 - [🎮 Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3854022157)
-  - Keep summons, Buffs and the crowded HUD under control.
+  - Set the order in which minions are dismissed and group buffs on your screen.
 
 ---
 
@@ -149,7 +149,7 @@ Terraria modding is a personal hobby. What started as a small fix for my own pla
 
 **Thanks for stopping by! 🍻**
 
-*Always happy to talk about research, games, or something interesting to build.*
+*Feel free to email me about research, games or a project you’re working on.*
 
 [📧 Email](mailto:yhu116@u.rochester.edu) · [🧩 Explore AQoL](https://steamcommunity.com/sharedfiles/filedetails/?id=3850056975)
 
